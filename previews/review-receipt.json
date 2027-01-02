@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 65408,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-power-heat\\dist\\skid-mod-power-heat.10d",
+    "path": "skid-mod-power-heat/dist/skid-mod-power-heat.10d",
     "sha256": "3f0f584abfe06007cbf3f87c36b16acbe5811778bb1e9ab3aa3ba931447dfaab"
   },
   "textures": {
     "asset_key": "outputs/skid-mod-power-heat.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-power-heat\\dist\\skid-mod-power-heat.hmc",
+    "hmc_path": "skid-mod-power-heat/dist/skid-mod-power-heat.hmc",
     "hmc_sha256": "9b3b1b42db94b3aba26242f00309a86e55807409951e70a4f11c3b0ff9846fca",
     "requested": 0,
     "resident": 0
