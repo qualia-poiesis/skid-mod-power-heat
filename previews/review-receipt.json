@@ -19,7 +19,7 @@
       0.8399999737739563,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 26,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 3.999277114868164,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 58688,
-    "path": "\\/?/<workspace>/poiesis/skid-mod-power-heat/dist/skid-mod-power-heat.10d",
-    "sha256": "afbf43adceb59c594a7ed97df5d522621b5124fcff70719ca91d12a55f21a032"
+    "bytes": 65408,
+    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-power-heat\\dist\\skid-mod-power-heat.10d",
+    "sha256": "3f0f584abfe06007cbf3f87c36b16acbe5811778bb1e9ab3aa3ba931447dfaab"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/skid-mod-power-heat.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-power-heat\\dist\\skid-mod-power-heat.hmc",
+    "hmc_sha256": "9b3b1b42db94b3aba26242f00309a86e55807409951e70a4f11c3b0ff9846fca",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 284694,
+      "bytes": 692046,
       "camera_distance_applied": 3.999277114868164,
       "camera_distance_requested": 3.999277114868164,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "062e0b6ed07875067a639d9d6dc4a77894eb4d7c6bfcb25ed764a001df139825",
-      "width": 2048
+      "height": 768,
+      "sha256": "531ae70da2038ab585097a6f078ca173ddd35128eb8c769ad4919a2c4462ff98",
+      "width": 768
     },
     {
-      "bytes": 211882,
+      "bytes": 677707,
       "camera_distance_applied": 3.999277114868164,
       "camera_distance_requested": 3.999277114868164,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "d05bd4037985cfacdc380b312c0e384a0d0538d5d705e52a08285211db1a1ea3",
-      "width": 2048
+      "height": 768,
+      "sha256": "272f45f58e0724d259311e0a5a06a5e6980dd9edd6db39e0a428204588a09f9d",
+      "width": 768
     },
     {
-      "bytes": 156326,
+      "bytes": 671871,
       "camera_distance_applied": 3.999277114868164,
       "camera_distance_requested": 3.999277114868164,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "0af63d0beb96998da0c1ed25b375d92627b88c0c4b52b8ca85a911dcc1516761",
-      "width": 2048
+      "height": 768,
+      "sha256": "7be4db08ba197463240fd818e927d76b0b8e158eb578fac3e682b17d0d88b722",
+      "width": 768
     }
   ]
 }
